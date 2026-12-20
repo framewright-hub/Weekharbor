@@ -1,0 +1,516 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09A39F4D827BD008770014A1 /* Pages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B4C0D3FB476E4F803D015B /* Pages.swift */; };
+		0BC2572BF52414400255EFCF /* Files.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D49CBF3E6E8A5840CD0BAB /* Files.swift */; };
+		0BD05FFB6B46AA9029C3E8E2 /* CalendarSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4288A87D643116CECF90E86E /* CalendarSync.swift */; };
+		0E1213EAAF6E914AA6D85FE0 /* RecoveryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E0D34A9527C698F0F09EE64 /* RecoveryTests.swift */; };
+		286C214F4080277CD80E00F1 /* Dashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DF795407692290F5FAEC91B /* Dashboard.swift */; };
+		2AE81F23ADE8358BBAB64A85 /* CalendarTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98ED1DA65A37FBBB069BDDDE /* CalendarTests.swift */; };
+		2E5A66CD8E317852AB4569DF /* Planning.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AA19DFCBFC6EA5052E66ADC /* Planning.swift */; };
+		35B4C817A1BDB87C11729C94 /* Contract.swift in Sources */ = {isa = PBXBuildFile; fileRef = 180FA80D15C485D8CA5F315D /* Contract.swift */; };
+		42B20EB7952D546C45B1A9FD /* CalendarBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33C250CA502D404CE2BB9342 /* CalendarBridge.swift */; };
+		53545BD93E144E4340BAD045 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 124C673565BC9D3154C43B56 /* Store.swift */; };
+		5F3CA98B1E70E86B427BBA83 /* Scenarios.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59069B441BA5284B02AD0EF4 /* Scenarios.swift */; };
+		63708391C67A2C9B36F03277 /* PlannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A378A91C07AC0473121E678D /* PlannerTests.swift */; };
+		63B164B709EEF20BC2CD99D0 /* Beacon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 906A1D9A89B2CCE5BBF25B92 /* Beacon.icns */; };
+		661E49D96FA3C31F334B6B2D /* Recovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B7A18F7DE1E6C1C01C0A2B5 /* Recovery.swift */; };
+		6DC4AD418B28EE989B4132FD /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = D35D7E3923E70FCC7FBC65B5 /* Design.swift */; };
+		7321ADBE9BE5703C0A5F400A /* MenuTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1BB51D3AE1D461EB925F65 /* MenuTools.swift */; };
+		7CE54B0EA1DDA3CDFFAB3629 /* Scheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D8710987F15178ACA89C510 /* Scheduler.swift */; };
+		7D29179F3450C66906EC6B49 /* Updates.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2994F5CF6C1D088F43ECC74E /* Updates.swift */; };
+		996E0123336725537D5A5218 /* BetaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6A6FD05F0F2FC572501317F /* BetaTests.swift */; };
+		A41D4842E79BC029204E105C /* UpdateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19CB027E7FC44D9A42FB0B56 /* UpdateTests.swift */; };
+		ABBFE2F2962866EED8F46EFC /* Timeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ABE99EA67A9D4C1EDFF1870 /* Timeline.swift */; };
+		ACFDDB72E92496C814261352 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = F217D48D86DC25B0D90A88DB /* Model.swift */; };
+		B3AF44856C880B1CD7EAC88B /* WeekharborApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0551A00C109351AD49F1DB44 /* WeekharborApp.swift */; };
+		C089DD44321E3301B5B0B3B5 /* Transfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BBCAB26C85B5BF9A3B5FE78 /* Transfer.swift */; };
+		E1FA46815D070AEAD8DA272F /* Editor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0177901CD5C273D31AF44F64 /* Editor.swift */; };
+		E5856446AAA19693B06C98CC /* BoundaryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC8D1F3DD63B55BF08B51327 /* BoundaryTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5FFD137BC0EA303834BA9DC3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0CFD6552553145448B646699 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 469BF9DFAD49A80A1B695E20;
+			remoteInfo = Weekharbor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0177901CD5C273D31AF44F64 /* Editor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Editor.swift; sourceTree = "<group>"; };
+		01B905255F84EA5C8469DFB0 /* WeekharborTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeekharborTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0551A00C109351AD49F1DB44 /* WeekharborApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekharborApp.swift; sourceTree = "<group>"; };
+		0B7A18F7DE1E6C1C01C0A2B5 /* Recovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recovery.swift; sourceTree = "<group>"; };
+		124C673565BC9D3154C43B56 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		180FA80D15C485D8CA5F315D /* Contract.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Contract.swift; sourceTree = "<group>"; };
+		182E61ADE15C15877F71A138 /* Weekharbor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Weekharbor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		19CB027E7FC44D9A42FB0B56 /* UpdateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateTests.swift; sourceTree = "<group>"; };
+		2994F5CF6C1D088F43ECC74E /* Updates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Updates.swift; sourceTree = "<group>"; };
+		2DF795407692290F5FAEC91B /* Dashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dashboard.swift; sourceTree = "<group>"; };
+		30D49CBF3E6E8A5840CD0BAB /* Files.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Files.swift; sourceTree = "<group>"; };
+		33C250CA502D404CE2BB9342 /* CalendarBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarBridge.swift; sourceTree = "<group>"; };
+		4288A87D643116CECF90E86E /* CalendarSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarSync.swift; sourceTree = "<group>"; };
+		4AA19DFCBFC6EA5052E66ADC /* Planning.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Planning.swift; sourceTree = "<group>"; };
+		59069B441BA5284B02AD0EF4 /* Scenarios.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scenarios.swift; sourceTree = "<group>"; };
+		59B4C0D3FB476E4F803D015B /* Pages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pages.swift; sourceTree = "<group>"; };
+		6BBCAB26C85B5BF9A3B5FE78 /* Transfer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transfer.swift; sourceTree = "<group>"; };
+		7C3B7DD0248B2D5E54375190 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		7D8710987F15178ACA89C510 /* Scheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scheduler.swift; sourceTree = "<group>"; };
+		7E0D34A9527C698F0F09EE64 /* RecoveryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryTests.swift; sourceTree = "<group>"; };
+		906A1D9A89B2CCE5BBF25B92 /* Beacon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = Beacon.icns; sourceTree = "<group>"; };
+		98ED1DA65A37FBBB069BDDDE /* CalendarTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarTests.swift; sourceTree = "<group>"; };
+		9ABE99EA67A9D4C1EDFF1870 /* Timeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Timeline.swift; sourceTree = "<group>"; };
+		A378A91C07AC0473121E678D /* PlannerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerTests.swift; sourceTree = "<group>"; };
+		C6A6FD05F0F2FC572501317F /* BetaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetaTests.swift; sourceTree = "<group>"; };
+		CC8D1F3DD63B55BF08B51327 /* BoundaryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoundaryTests.swift; sourceTree = "<group>"; };
+		D35D7E3923E70FCC7FBC65B5 /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		F217D48D86DC25B0D90A88DB /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		FA1BB51D3AE1D461EB925F65 /* MenuTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuTools.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		023C04E183A5F4A9E29BADB9 /* WeekharborTests */ = {
+			isa = PBXGroup;
+			children = (
+				C6A6FD05F0F2FC572501317F /* BetaTests.swift */,
+				CC8D1F3DD63B55BF08B51327 /* BoundaryTests.swift */,
+				98ED1DA65A37FBBB069BDDDE /* CalendarTests.swift */,
+				A378A91C07AC0473121E678D /* PlannerTests.swift */,
+				7E0D34A9527C698F0F09EE64 /* RecoveryTests.swift */,
+				19CB027E7FC44D9A42FB0B56 /* UpdateTests.swift */,
+			);
+			name = WeekharborTests;
+			path = Tests/WeekharborTests;
+			sourceTree = "<group>";
+		};
+		081C1F441AC50C832285E591 = {
+			isa = PBXGroup;
+			children = (
+				6F057D78B0F351224AEA4407 /* Resources */,
+				5D40B3E6D38926EDDB411C87 /* Weekharbor */,
+				023C04E183A5F4A9E29BADB9 /* WeekharborTests */,
+				8E53F192EC6A0E75A37F26B8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5D40B3E6D38926EDDB411C87 /* Weekharbor */ = {
+			isa = PBXGroup;
+			children = (
+				33C250CA502D404CE2BB9342 /* CalendarBridge.swift */,
+				4288A87D643116CECF90E86E /* CalendarSync.swift */,
+				180FA80D15C485D8CA5F315D /* Contract.swift */,
+				2DF795407692290F5FAEC91B /* Dashboard.swift */,
+				D35D7E3923E70FCC7FBC65B5 /* Design.swift */,
+				0177901CD5C273D31AF44F64 /* Editor.swift */,
+				30D49CBF3E6E8A5840CD0BAB /* Files.swift */,
+				FA1BB51D3AE1D461EB925F65 /* MenuTools.swift */,
+				F217D48D86DC25B0D90A88DB /* Model.swift */,
+				59B4C0D3FB476E4F803D015B /* Pages.swift */,
+				4AA19DFCBFC6EA5052E66ADC /* Planning.swift */,
+				0B7A18F7DE1E6C1C01C0A2B5 /* Recovery.swift */,
+				59069B441BA5284B02AD0EF4 /* Scenarios.swift */,
+				7D8710987F15178ACA89C510 /* Scheduler.swift */,
+				124C673565BC9D3154C43B56 /* Store.swift */,
+				9ABE99EA67A9D4C1EDFF1870 /* Timeline.swift */,
+				6BBCAB26C85B5BF9A3B5FE78 /* Transfer.swift */,
+				2994F5CF6C1D088F43ECC74E /* Updates.swift */,
+				0551A00C109351AD49F1DB44 /* WeekharborApp.swift */,
+			);
+			name = Weekharbor;
+			path = Sources/Weekharbor;
+			sourceTree = "<group>";
+		};
+		6F057D78B0F351224AEA4407 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				906A1D9A89B2CCE5BBF25B92 /* Beacon.icns */,
+				7C3B7DD0248B2D5E54375190 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8E53F192EC6A0E75A37F26B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				182E61ADE15C15877F71A138 /* Weekharbor.app */,
+				01B905255F84EA5C8469DFB0 /* WeekharborTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		469BF9DFAD49A80A1B695E20 /* Weekharbor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 64C04B49DD348819680850AD /* Build configuration list for PBXNativeTarget "Weekharbor" */;
+			buildPhases = (
+				F2C6C7566AF3FB72B7F639FD /* Sources */,
+				D0017DC3DA56B64F211E34D9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Weekharbor;
+			packageProductDependencies = (
+			);
+			productName = Weekharbor;
+			productReference = 182E61ADE15C15877F71A138 /* Weekharbor.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D0E2B9E0A1133C0193398D62 /* WeekharborTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 08BB4A63E28EC58FA5040F1F /* Build configuration list for PBXNativeTarget "WeekharborTests" */;
+			buildPhases = (
+				367EC8ADF29DADE454E48412 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DFE38FD0D42E8CCFDDD6B2A6 /* PBXTargetDependency */,
+			);
+			name = WeekharborTests;
+			packageProductDependencies = (
+			);
+			productName = WeekharborTests;
+			productReference = 01B905255F84EA5C8469DFB0 /* WeekharborTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0CFD6552553145448B646699 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					469BF9DFAD49A80A1B695E20 = {
+						ProvisioningStyle = Manual;
+					};
+					D0E2B9E0A1133C0193398D62 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 2A83A1CC3098AFD169C46B27 /* Build configuration list for PBXProject "Weekharbor" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 081C1F441AC50C832285E591;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8E53F192EC6A0E75A37F26B8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				469BF9DFAD49A80A1B695E20 /* Weekharbor */,
+				D0E2B9E0A1133C0193398D62 /* WeekharborTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D0017DC3DA56B64F211E34D9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				63B164B709EEF20BC2CD99D0 /* Beacon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		367EC8ADF29DADE454E48412 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				996E0123336725537D5A5218 /* BetaTests.swift in Sources */,
+				E5856446AAA19693B06C98CC /* BoundaryTests.swift in Sources */,
+				2AE81F23ADE8358BBAB64A85 /* CalendarTests.swift in Sources */,
+				63708391C67A2C9B36F03277 /* PlannerTests.swift in Sources */,
+				0E1213EAAF6E914AA6D85FE0 /* RecoveryTests.swift in Sources */,
+				A41D4842E79BC029204E105C /* UpdateTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2C6C7566AF3FB72B7F639FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42B20EB7952D546C45B1A9FD /* CalendarBridge.swift in Sources */,
+				0BD05FFB6B46AA9029C3E8E2 /* CalendarSync.swift in Sources */,
+				35B4C817A1BDB87C11729C94 /* Contract.swift in Sources */,
+				286C214F4080277CD80E00F1 /* Dashboard.swift in Sources */,
+				6DC4AD418B28EE989B4132FD /* Design.swift in Sources */,
+				E1FA46815D070AEAD8DA272F /* Editor.swift in Sources */,
+				0BC2572BF52414400255EFCF /* Files.swift in Sources */,
+				7321ADBE9BE5703C0A5F400A /* MenuTools.swift in Sources */,
+				ACFDDB72E92496C814261352 /* Model.swift in Sources */,
+				09A39F4D827BD008770014A1 /* Pages.swift in Sources */,
+				2E5A66CD8E317852AB4569DF /* Planning.swift in Sources */,
+				661E49D96FA3C31F334B6B2D /* Recovery.swift in Sources */,
+				5F3CA98B1E70E86B427BBA83 /* Scenarios.swift in Sources */,
+				7CE54B0EA1DDA3CDFFAB3629 /* Scheduler.swift in Sources */,
+				53545BD93E144E4340BAD045 /* Store.swift in Sources */,
+				ABBFE2F2962866EED8F46EFC /* Timeline.swift in Sources */,
+				C089DD44321E3301B5B0B3B5 /* Transfer.swift in Sources */,
+				7D29179F3450C66906EC6B49 /* Updates.swift in Sources */,
+				B3AF44856C880B1CD7EAC88B /* WeekharborApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DFE38FD0D42E8CCFDDD6B2A6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 469BF9DFAD49A80A1B695E20 /* Weekharbor */;
+			targetProxy = 5FFD137BC0EA303834BA9DC3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		03DA4FE0E7A23ABF74497438 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = cloud.framewright.weekharbor.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Weekharbor.app/Contents/MacOS/Weekharbor";
+			};
+			name = Debug;
+		};
+		1BC49FBECE668FD7F7A51826 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = cloud.framewright.weekharbor;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		264F8192420FCCD3DB4D6957 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = cloud.framewright.weekharbor.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Weekharbor.app/Contents/MacOS/Weekharbor";
+			};
+			name = Release;
+		};
+		671B170BD4DED217D68D2282 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = cloud.framewright.weekharbor;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		6F189AB84F6553FC06A47446 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 12;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+		99CE2ADCAB7D10F552C77BCE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 12;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		08BB4A63E28EC58FA5040F1F /* Build configuration list for PBXNativeTarget "WeekharborTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03DA4FE0E7A23ABF74497438 /* Debug */,
+				264F8192420FCCD3DB4D6957 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2A83A1CC3098AFD169C46B27 /* Build configuration list for PBXProject "Weekharbor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6F189AB84F6553FC06A47446 /* Debug */,
+				99CE2ADCAB7D10F552C77BCE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		64C04B49DD348819680850AD /* Build configuration list for PBXNativeTarget "Weekharbor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1BC49FBECE668FD7F7A51826 /* Debug */,
+				671B170BD4DED217D68D2282 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0CFD6552553145448B646699 /* Project object */;
+}
