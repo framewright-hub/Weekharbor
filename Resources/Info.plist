@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleIconFile</key>
+	<string>Beacon.icns</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+	</array>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Choose calendars to check busy times and optionally publish approved sessions to a separate Weekharbor calendar.</string>
+	<key>WeekharborReleaseChannel</key>
+	<string>stable</string>
+</dict>
+</plist>
